@@ -1,4 +1,4 @@
-# Anweshan — SINDy Discovery Pipeline
+# SINDy Discovery Pipeline
 
 Data-driven recovery of governing equations for the *"Discovering the Laws Hidden in
 Data"* dataset. One methodology, run unchanged across every regime and on the hidden
@@ -25,7 +25,7 @@ system (as the evaluation protocol requires — no bespoke per-system model).
 
 ## Usage
 ```bash
-DATA="/path/to/Anweshan_Long_PS_Participant_Dataset_v1.1"
+DATA="/path/to/Participant_Dataset_v1.1"
 
 # Benchmarks, one regime, with validation on held-out ICs:
 python run.py --data-root "$DATA" --regime dense_clean

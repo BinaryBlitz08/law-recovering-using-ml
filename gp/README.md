@@ -1,4 +1,4 @@
-# Anweshan — Genetic-Programming Symbolic Regression
+# Genetic-Programming Symbolic Regression
 
 A second, independent discovery method for the *"Discovering the Laws Hidden in Data"*
 dataset, for the experiments-section comparison against SINDy.
@@ -41,7 +41,7 @@ kind of reliability flag (stable / low-confidence / unrecoverable).
 
 ## Usage
 ```bash
-DATA="/path/to/Anweshan_Long_PS_Participant_Dataset_v1.1"
+DATA="/path/to/Participant_Dataset_v1.1"
 
 python run_gp.py --data-root "$DATA" --regime dense_clean                 # all benchmarks
 python run_gp.py --data-root "$DATA" --system SYS_C_LORENZ                 # one system
