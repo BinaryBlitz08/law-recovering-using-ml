@@ -1,0 +1,18 @@
+
+########## HIDDEN SYSTEM (GP) — regime=dense_clean ##########
+
+=== HIDDEN ===
+  dx1/dt = 0.0260000000000000
+       R2=-0.1846  complexity=1 nodes  (R2 across 5 restarts: -0.222..-0.185)
+       monomial recovery freq: 1:1.00
+       reliability: UNRECOVERABLE (low fit)
+  dx2/dt = -0.00800000000000000
+       R2=-0.0007  complexity=1 nodes  (R2 across 5 restarts: -0.017..-0.001)
+       monomial recovery freq: 1:1.00
+       reliability: UNRECOVERABLE (low fit)
+  dx3/dt = 0.076*x2 - 0.016
+       R2=0.1057  complexity=3 nodes  (R2 across 5 restarts: 0.100..0.106)
+       monomial recovery freq: x2:1.00
+       reliability: UNRECOVERABLE (low fit)
+
+wrote /Users/saigouravsahoo/Downloads/anweshan_gp/results/gp_equations.csv  (3 rows)
